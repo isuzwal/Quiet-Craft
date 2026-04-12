@@ -17,5 +17,9 @@ export const DocsLink:DocsLinks[]=[
     {
         name:"Social Media",
         link:"/docs/social-media-animation"
+    },
+    {
+        name:"Text Reval",
+        link:"/docs/text-reval"
     }
 ]

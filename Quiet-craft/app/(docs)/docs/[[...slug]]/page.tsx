@@ -10,8 +10,10 @@ import { CustomButton } from '@/components/ui/custom-button';
 import { AnimationCard } from '@/components/ui/animation-card';
 import type { Metadata } from 'next';
 import { CardContainer } from '@/components/ui/card-container';
-import { ButtonContainer } from '@/components/ui/button-conatiner';
-import { VoiceCardContainer, VoiceChart } from '@/components/ui/voice-chat-card';
+
+import { VoiceChart } from '@/components/ui/voice-chat-card';
+import { SocialMedia } from '@/components/ui/social-media';
+import { TextAnimation } from '@/components/ui/animation-seq';
 
 // Statics page
 export async function generateStaticParams() {
@@ -202,12 +204,12 @@ export default async function Page({ params }: { params: Promise<{ slug?: string
                   {children}
                 </li>
               ),
-              CardContainer, // card container
-              ButtonContainer, // button conatiner
+              CardContainer,
               AnimationCard,
               CustomButton,
-              VoiceCardContainer, // voice  container card
               VoiceChart,
+              SocialMedia,
+              TextAnimation,
             }}
           />
         </div>
