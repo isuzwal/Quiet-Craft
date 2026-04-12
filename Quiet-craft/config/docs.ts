@@ -13,5 +13,9 @@ export const DocsLink:DocsLinks[]=[
     {
         name:"Voice Card",
         link:"/docs/voice-card"
+    },
+    {
+        name:"Social Media",
+        link:"/docs/social-media-animation"
     }
 ]
