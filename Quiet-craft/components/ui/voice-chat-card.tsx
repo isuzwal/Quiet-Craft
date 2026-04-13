@@ -101,7 +101,12 @@ export const VoiceChart = () => {
           </div>
           {open && (
             <div className="flex  flex-col justify-center items-center gap-1.5 py-1 ">
-              <button className=" max-w-[14rem] w-full px-2 py-1.5 text-[13px] font-sans font-medium dark:text-neutral-300/90 text-neutral-800/90 border-[1.5px] bg-slate-100 border-slate-200 dark:bg-neutral-900  dark:border-neutral-900/20 flex justify-center items-center rounded-md">
+              <button
+                className="  max-w-[14rem] w-full px-2 py-1.5 text-[13px] font-sans font-medium dark:text-neutral-300/90 text-neutral-800/90 border-[1.5px] bg-slate-100 border-slate-200 dark:bg-neutral-950  dark:border-neutral-900/80 flex justify-center items-center rounded-lg
+                shadow-[inset_0_2px_4px_rgba(250,250,250,1)]  
+                dark:shadow-[inset_0_2px_4px_rgba(40,40,40,0.9),_inset_0_-1px_1px_rgba(40,40,40,0.9)]
+                "
+              >
                 Join Now
               </button>
               <p className="text-xs text-neutral-500 text-center font-medium">
@@ -114,7 +119,6 @@ export const VoiceChart = () => {
     </div>
   );
 };
-
 interface ChildreProps {
   children: React.ReactNode;
 }
