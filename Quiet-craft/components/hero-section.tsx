@@ -4,8 +4,8 @@ import Link from 'next/link';
 import { motion } from 'motion/react';
 export const HeroSection = () => {
   return (
-    <div className="w-full  py-10 ">
-      <div className="flex flex-col gap-4   py-10 justify-center items-center">
+    <div className="w-full  py-12 ">
+      <div className="flex flex-col gap-4   py-12 justify-center items-center">
         <button
           // href="/craft"
           className="inline-flex  gap-2 group px-4 py-1.5 relative justify-between items-center duration-300 ease-in-out transition-all text-foreground/70 hover:text-foreground/60 hover:bg-neutral-100 dark:text-foreground/70
@@ -38,7 +38,7 @@ export const HeroSection = () => {
             <h1 className="font-medium  text-2xl sm:text-4xl dark:text-secondary-foreground/90  text-primary text-shadow-accent-foreground tracking-tighter   ">
               A personal collection of UI experiments and interface ideas
             </h1>
-            <p className="text-[13px] mt-1.5 sm:mt-0 tracking-tight font-medium text-center text-neutral-600 dark:text-neutral-400 ">
+            <p className="text-[12px] mt-1.5 sm:mt-0 tracking-tight font-medium text-center text-neutral-600 dark:text-neutral-400 ">
               Quiet Craft is my playground where I explore modern UI components, layouts and small
               design experiments while learning and building.
             </p>
