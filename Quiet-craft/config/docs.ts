@@ -3,8 +3,8 @@ import { DocsLinks } from "./types";
 
 export const DocsLink:DocsLinks[]=[
     {
-        name:"Animation card",
-        link:"/docs/animation-card"
+        name:"Hover card",
+        link:"/docs/hover-card"
     },
     {
         name:"Buttons",
@@ -15,8 +15,8 @@ export const DocsLink:DocsLinks[]=[
         link:"/docs/voice-card"
     },
     {
-        name:"Social Media",
-        link:"/docs/social-media-animation"
+        name:"Fade Reval",
+        link:"/docs/fade-reval"
     },
     {
         name:"Text Reval",
