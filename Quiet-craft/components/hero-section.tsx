@@ -34,11 +34,11 @@ export const HeroSection = () => {
           </p>
         </button>
         <div className="w-full flex flex-col mt-4 text-center gap-1 justify-center items-center ">
-          <div className="max-w-xl flex flex-col gap-1 w-full mx-auto ">
-            <h1 className="font-medium  text-2xl sm:text-4xl dark:text-secondary-foreground/90  text-primary text-shadow-accent-foreground tracking-tighter   ">
+          <div className="max-w-2xl flex flex-col gap-1 w-full mx-auto ">
+            <h1 className="font-semibold  text-2xl sm:text-4xl dark:text-secondary-foreground/90  text-primary text-shadow-accent-foreground tracking-tighter   ">
               A personal collection of UI experiments and interface ideas
             </h1>
-            <p className="text-[12px] mt-1.5 sm:mt-0 tracking-tight font-medium text-center text-neutral-600 dark:text-neutral-400 ">
+            <p className="text-sm mt-1.5 sm:mt-0 tracking-tight font-medium text-center text-neutral-600 dark:text-neutral-400 ">
               Quiet Craft is my playground where I explore modern UI components, layouts and small
               design experiments while learning and building.
             </p>
@@ -82,7 +82,7 @@ export const HeroSection = () => {
             initial="rest"
             className="text-[14px] px-4 py-0.5  font-medium cursor-pointer dark:bg-neutral-950 rounded-md border dark:border-neutral-900/80 "
           >
-            <Link href="/docs/animation-card">
+            <Link href="/docs/hover-card">
               <div className=" relative overflow-hidden h-5">
                 <motion.span
                   variants={{
@@ -92,7 +92,7 @@ export const HeroSection = () => {
                   transition={{ duration: 0.4, ease: 'easeInOut' }}
                   className=" block  "
                 >
-                  Explore Components
+                  Explore a Designs
                 </motion.span>
                 <motion.span
                   variants={{
@@ -102,7 +102,7 @@ export const HeroSection = () => {
                   transition={{ duration: 0.4, ease: 'easeInOut' }}
                   className="absolute inset-0 flex items-center justify-center"
                 >
-                  See a Components
+                  See a Designs
                 </motion.span>
               </div>
             </Link>
