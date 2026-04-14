@@ -1,5 +1,6 @@
 import { BlindsIcon } from 'lucide-react';
 import { VoiceChart } from './ui/voice-chat-card';
+import { SocialMedia } from './ui/social-media';
 
 export const ShowCase = () => {
   return (
@@ -25,14 +26,16 @@ export const ShowCase = () => {
           </div>
         </div>
       </div>
-      {/* <div className="w-full   flex justify-between items-center">
-          <div className=" border-[1px] border-dashed px-4 h-[272px]  py-1.5  bg-white border-neutral-200/60 dark:bg-neutral-950 dark:border-neutral-900 dark:shadow-[0.5px_0px_0px-to-black)]">
-            <div className="">
-              <h1 className="text-sm font-sans font-medium">Voice card</h1>
-            </div>
-            <VoiceChart />
+      {/* <div className="w-full mt-5  flex justify-between items-center">
+        <div className="  flex flex-col border-[1px]  px-4 max-w-xs  w-full  h-[272px]  py-2 rounded-lg relative overflow-hidden  bg-white border-neutral-200/60 dark:bg-neutral-950 dark:border-neutral-900 dark:shadow-[0.5px_0px_0px-to-black)]">
+          <div className=" ">
+            <h1 className="text-sm font-sans font-medium dark:text-neutral-300  text-neutral-800">
+              Voice card
+            </h1>
           </div>
-        </div> */}
+          <SocialMedia />
+        </div>
+      </div> */}
     </div>
   );
 };

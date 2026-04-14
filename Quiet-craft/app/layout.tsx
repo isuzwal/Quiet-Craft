@@ -40,7 +40,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={cn('antialiased ', fontVariables)}>
+      <body className={cn('antialiased  dark:bg-neutral-950/80 bg-gray-100 ', fontVariables)}>
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
           <TooltipProvider>{children}</TooltipProvider>
         </ThemeProvider>
