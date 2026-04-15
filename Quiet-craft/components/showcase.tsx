@@ -1,10 +1,8 @@
-import { BlindsIcon } from 'lucide-react';
-import { VoiceChart } from './ui/voice-chat-card';
-import { SocialMedia } from './ui/social-media';
+import Image from 'next/image';
 
 export const ShowCase = () => {
   return (
-    <div className="px-2  py-8  w-full ">
+    <div className="px-2  py-8 max-h-screen   w-full ">
       <div className="flex  flex-col  justify-center items-center  py-4 ">
         <h1 className=" text-2xl sm:text-4xl   font-semibold tracking-tighter font-sans  text-neutral-900 dark:text-neutral-200 ">
           See What I&apos;ve Built
@@ -26,16 +24,161 @@ export const ShowCase = () => {
           </div>
         </div>
       </div>
-      {/* <div className="w-full mt-5  flex justify-between items-center">
-        <div className="  flex flex-col border-[1px]  px-4 max-w-xs  w-full  h-[272px]  py-2 rounded-lg relative overflow-hidden  bg-white border-neutral-200/60 dark:bg-neutral-950 dark:border-neutral-900 dark:shadow-[0.5px_0px_0px-to-black)]">
-          <div className=" ">
-            <h1 className="text-sm font-sans font-medium dark:text-neutral-300  text-neutral-800">
-              Voice card
-            </h1>
+      <div className="w-full  mt-6 grid  gap-2 grid-cols-1 sm:grid-cols-3 sm:px-1.5 ">
+        {/*First one  */}
+        <div className="flex w-full group overflow-hidden flex-col  duration-300 ease-in transition-all dark:bg-black/80 dark:border-neutral-800 bg-white/80 border border-dashed border-neutral-300 ">
+          <div className="w-full h-44  group border-dashed px-2 py-2  border-b flex flex-col gap-1 p-2">
+            <div className=" relative  group overflow-hidden h-full w-full">
+              <Image
+                src="/images/landing.png"
+                alt="Quite-craft"
+                fill
+                className="w-full h-full object-cover  rounded-lg  "
+              />
+            </div>
           </div>
-          <SocialMedia />
+          <div className="px-2.5 py-1.5  flex flex-col gap-1 dark:group-hover:bg-neutral-900/90  group-hover:bg-neutral-200/90 duration-900  ease-in-out transition-all">
+            <span className="text-[10px] font-mono font-medium text-neutral-400 dark:text-neutral-500 uppercase tracking-widest">
+              Coming Soon
+            </span>
+            <h1 className="text-lg font-bold font-sans dark:text-neutral-300/90 text-neutral-800/90">
+              Quiet Craft
+            </h1>
+            <p className="text-xs font-sans font-medium dark:text-neutral-400 text-neutral-600 leading-relaxed">
+              A personal collection of UI experiments.Built with Next.js, Framer Motion & Tailwind.
+            </p>
+            <div className="px-2  py-1 flex gap-1.5 flex-wrap">
+              {['Next.js', 'Motion', 'Shadcn'].map((t) => (
+                <span
+                  key={t}
+                  className="text-[10px] px-1.5 py-0.5 rounded-md font-mono bg-neutral-100 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-400"
+                >
+                  {t}
+                </span>
+              ))}
+            </div>
+          </div>
         </div>
-      </div> */}
+        {/*Second one  */}
+        <div className="flex w-full group overflow-hidden flex-col  duration-300 ease-in transition-all dark:bg-black/80 dark:border-neutral-800 bg-white/80 border border-dashed border-neutral-300 ">
+          <div className="w-full h-44  group border-dashed px-2 py-2  border-b flex flex-col gap-1 p-2">
+            <div className="flex items-center justify-between">
+              <span className="text-[11px] font-semibold font-sans text-neutral-800 dark:text-neutral-200">
+                Heal<span className="text-emerald-600">vora</span>
+              </span>
+              <span className="text-[9px] font-sans bg-emerald-100 dark:bg-emerald-900 text-emerald-700 dark:text-emerald-300 px-2 py-0.5 rounded-lg">
+                Live
+              </span>
+            </div>
+            <div className="flex items-center gap-2 mt-1  border border-neutral-200 dark:border-neutral-800 rounded-lg p-1.5 bg-white dark:bg-neutral-900">
+              <div className="w-6 h-6 rounded-md bg-emerald-50 dark:bg-emerald-950 flex items-center justify-center text-[8px] font-semibold text-emerald-700 dark:text-emerald-300 shrink-0">
+                DR
+              </div>
+              <div>
+                <div className="text-[10px] font-medium text-neutral-800 dark:text-neutral-200">
+                  Dr. Aryan Mehta
+                </div>
+                <div className="text-[9px] text-neutral-500">Cardiologist · 4.9 ★</div>
+              </div>
+            </div>
+            <div className="flex gap-1 mt-1.5">
+              {[
+                { t: '09:00', s: 'taken' },
+                { t: '10:00', s: 'taken' },
+                { t: '11:00', s: 'selected' },
+                { t: '14:00', s: '' },
+                { t: '15:00', s: '' },
+              ].map(({ t, s }) => (
+                <div
+                  key={t}
+                  className={`flex-1 text-center text-[9px] font-mono py-1 rounded-md border ${
+                    s === 'taken'
+                      ? 'border-neutral-200 dark:border-neutral-800 text-neutral-300 dark:text-neutral-700 line-through'
+                      : s === 'selected'
+                        ? 'border-emerald-400 bg-emerald-50 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 font-medium'
+                        : 'border-neutral-200 dark:border-neutral-800 text-neutral-500'
+                  }`}
+                >
+                  {t}
+                </div>
+              ))}
+            </div>
+            <div className=" mt-0.5 w-full text-[10px] font-medium text-center py-1.5 rounded-md bg-emerald-700 dark:bg-emerald-800 text-emerald-50">
+              Book Appointment
+            </div>
+          </div>
+          <div className="px-2.5 py-1.5  flex flex-col gap-1 dark:group-hover:bg-neutral-900/90 group-hover:bg-neutral-200/90 duration-900  ease-in-out transition-all">
+            <span className="text-[10px] font-mono text-neutral-400 dark:text-neutral-600 uppercase tracking-widest">
+              Coming Soon
+            </span>
+            <h1 className="text-lg font-bold font-sans dark:text-neutral-300/90 text-neutral-800/90">
+              Healvora
+            </h1>
+            <p className="text-xs font-sans text-neutral-500 dark:text-neutral-400 leading-relaxed">
+              Hospital management system with doctor listings and appointment booking.
+            </p>
+            <div className="px-2  py-1 flex gap-1.5 flex-wrap">
+              {['Next.js', 'Motion', 'Shadcn'].map((t) => (
+                <span
+                  key={t}
+                  className="text-[10px] px-1.5 py-0.5 rounded-md font-mono bg-neutral-100 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-400"
+                >
+                  {t}
+                </span>
+              ))}
+            </div>
+          </div>
+        </div>
+        {/*Third one  */}
+        <div className="flex w-full group overflow-hidden flex-col  duration-300 ease-in transition-all dark:bg-black/80 dark:border-neutral-800 bg-white/80 border border-dashed border-neutral-300 ">
+          <div className="w-full h-44 bg-neutral-50 dark:bg-neutral-950 border-b border-dashed border-neutral-300 dark:border-neutral-800 flex items-center justify-center">
+            <div className="flex flex-col items-center gap-2.5 border border-neutral-200 dark:border-neutral-800 rounded-xl p-4 bg-white dark:bg-neutral-900 mx-4 w-full">
+              <div className="relative w-9 h-9 rounded-full border border-neutral-300 dark:border-neutral-700 flex items-center justify-center">
+                <div className="absolute w-12 h-12 rounded-full border border-neutral-200 dark:border-neutral-800 animate-ping opacity-30" />
+                <span className="text-sm">🎙</span>
+              </div>
+              {/* Waveform bars */}
+              <div className="flex items-center gap-0.5 h-5">
+                {[6, 14, 20, 14, 8, 18, 10].map((h, i) => (
+                  <div
+                    key={i}
+                    style={{ height: h, animationDelay: `${i * 0.1}s` }}
+                    className="w-0.5 rounded-full bg-neutral-400 dark:bg-neutral-500 animate-pulse"
+                  />
+                ))}
+              </div>
+              <div className="flex items-center gap-1.5">
+                <div className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
+                <span className="text-[10px] font-mono text-neutral-400 dark:text-neutral-500 tracking-wide">
+                  listening...
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <div className="px-2.5 py-1.5  flex flex-col gap-1 dark:group-hover:bg-neutral-900/90 group-hover:bg-neutral-200/90 duration-900  ease-in-out transition-all">
+            <span className="text-[10px] font-mono text-neutral-400 dark:text-neutral-600 uppercase tracking-widest">
+              Coming Soon
+            </span>
+            <h1 className="text-lg font-bold font-sans dark:text-neutral-300/90 text-neutral-800/90">
+              Voice Card UI
+            </h1>
+            <p className="text-xs font-sans text-neutral-500 dark:text-neutral-400 leading-relaxed">
+              Animated card for real-time voice interactions with waveform state transitions.
+            </p>
+            <div className="px-2  py-1 flex gap-1.5 flex-wrap">
+              {['Next.js', 'Motion', 'Shadcn'].map((t) => (
+                <span
+                  key={t}
+                  className="text-[10px] px-1.5 py-0.5 rounded-md font-mono bg-neutral-100 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-400"
+                >
+                  {t}
+                </span>
+              ))}
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
   );
 };

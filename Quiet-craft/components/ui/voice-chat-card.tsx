@@ -59,7 +59,7 @@ export const VoiceChart = () => {
           initial={false}
           animate={{
             width: open ? '18rem' : '14rem',
-            padding: open ? '' : '0px',
+            padding: open ? '' : '1px',
             borderRadius: open ? '' : '26px',
           }}
           transition={{

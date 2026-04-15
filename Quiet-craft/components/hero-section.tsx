@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { motion } from 'motion/react';
 export const HeroSection = () => {
   return (
-    <div className="w-full  py-12 ">
+    <div className="w-full  max-h-screen  py-12 ">
       <div className="flex flex-col gap-4   py-12 justify-center items-center">
         <button
           // href="/craft"

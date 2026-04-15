@@ -142,9 +142,9 @@ export default async function Page({ params }: { params: Promise<{ slug?: string
                 </h2>
               ),
               h3: ({ children }) => (
-                <h2 className=" dark:border-neutral-800  font-semibold text-sm  text-neutral-800/90 dark:text-neutral-300 font-sans tracking-tight border-slate-200 pt-2 ">
+                <h3 className=" dark:border-neutral-800  font-semibold text-sm  text-neutral-800/90 dark:text-neutral-300 font-sans tracking-tight border-slate-200 pt-2 ">
                   {children}
-                </h2>
+                </h3>
               ),
               p: ({ children }) => (
                 <p className="font-medium  font-sans dark:text-neutral-400 text-neutral-700 text-[14px]  tracking-wide leading-normal">
