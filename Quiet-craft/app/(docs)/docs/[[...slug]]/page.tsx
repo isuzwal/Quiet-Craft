@@ -14,7 +14,7 @@ import { CardContainer } from '@/components/ui/card-container';
 import { VoiceChart } from '@/components/ui/voice-chat-card';
 import { SocialMedia } from '@/components/ui/social-media';
 import { TextAnimation } from '@/components/ui/animation-seq';
-
+import { FeaturesCard } from '@/components/ui/features-card';
 // Statics page
 export async function generateStaticParams() {
   const contentDir = path.join(process.cwd(), '/content/docs');
@@ -210,6 +210,7 @@ export default async function Page({ params }: { params: Promise<{ slug?: string
               VoiceChart,
               SocialMedia,
               TextAnimation,
+              FeaturesCard,
             }}
           />
         </div>

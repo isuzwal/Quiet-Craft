@@ -21,5 +21,9 @@ export const DocsLink:DocsLinks[]=[
     {
         name:"Text Reval",
         link:"/docs/text-reval"
+    },
+    {
+        name:"Feature Card",
+        link:"/docs/feature-card"
     }
 ]

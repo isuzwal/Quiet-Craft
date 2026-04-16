@@ -2,7 +2,7 @@ import Image from 'next/image';
 
 export const ShowCase = () => {
   return (
-    <div className="px-2  py-8 max-h-screen   w-full ">
+    <div className="px-2 max-w-5xl mx-auto w-full  py-8 max-h-screen   w-full ">
       <div className="flex  flex-col  justify-center items-center  py-4 ">
         <h1 className=" text-2xl sm:text-4xl   font-semibold tracking-tighter font-sans  text-neutral-900 dark:text-neutral-200 ">
           See What I&apos;ve Built

@@ -30,7 +30,7 @@ function NavBara() {
 
   return (
     <nav
-      className={` max-w-7xl mx-auto   dark:border-neutral-700 border-neutral-300  px-1.5  sm:py-2 py-1.5  sticky top-0 w-full boder z-50  backdrop-blur-2xl  ${scrolled ? '   ' : null}   flex justify-between `}
+      className={` max-w-6xl mx-auto   dark:border-neutral-700 border-neutral-300  px-1.5  sm:py-2 py-1.5  sticky top-0 w-full boder z-50  backdrop-blur-2xl  ${scrolled ? '   ' : null}   flex justify-between `}
     >
       <div className="flex items-center  w-full    gap-1.5 justify-between">
         <div className="flex  items-center gap-3">
