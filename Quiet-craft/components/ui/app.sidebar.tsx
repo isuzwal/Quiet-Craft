@@ -6,7 +6,7 @@ import { ScrollArea } from './scroll-area';
 import { DocsLink } from '@/config/docs';
 import { usePathname } from 'next/navigation';
 import { motion } from 'motion/react';
-import { useState } from 'react';
+
 export function AppSidebar() {
   const { toggleSidebar } = useSidebar();
   const pathname = usePathname();
