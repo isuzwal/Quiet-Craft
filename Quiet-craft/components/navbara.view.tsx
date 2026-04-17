@@ -2,6 +2,7 @@
 
 import { Moon, Sun } from 'lucide-react';
 import { useTheme } from 'next-themes';
+import Image from 'next/image';
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
 
@@ -34,8 +35,16 @@ function NavBara() {
     >
       <div className="flex items-center  w-full    gap-1.5 justify-between">
         <div className="flex  items-center gap-3">
-          <Link href="/" className="flex items-center gap-2">
-            <span className="text-base font-semibold tracking-tight">Quiet Craft</span>
+          <Link href="/" className="flex items-center gap-1.5">
+            <div className=" relative h-6 w-6 border-[1.5px] overflow-hidden rounded-lg border-neutral-100 dark:border-neutral-900">
+              <Image
+                src="/images/logo.png"
+                alt="Quite-craft-logo"
+                fill
+                className="object-cover absolute    h-full w-full"
+              />
+            </div>
+            <span className="text-base sm:text-xl font-semibold tracking-tight">Quiet Craft</span>
           </Link>
         </div>
         <button

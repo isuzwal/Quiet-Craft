@@ -1,8 +1,9 @@
 import Image from 'next/image';
+import Link from 'next/link';
 
 export const ShowCase = () => {
   return (
-    <div className="px-2 max-w-5xl mx-auto w-full  py-8 max-h-screen   w-full ">
+    <div className="px-2   w-full  py-8 min-h-screen    ">
       <div className="flex  flex-col  justify-center items-center  py-4 ">
         <h1 className=" text-2xl sm:text-4xl   font-semibold tracking-tighter font-sans  text-neutral-900 dark:text-neutral-200 ">
           See What I&apos;ve Built
@@ -25,7 +26,45 @@ export const ShowCase = () => {
         </div>
       </div>
       <div className="w-full  mt-6 grid  gap-2 grid-cols-1 sm:grid-cols-3 sm:px-1.5 ">
-        {/*First one  */}
+        <div className="flex w-full group overflow-hidden flex-col  duration-300 ease-in transition-all dark:bg-black/80 dark:border-neutral-800 bg-white/80 border border-dashed border-neutral-300 ">
+          <div className="w-full h-44  group border-dashed px-2 py-2  border-b flex flex-col gap-1 p-2">
+            <div className=" relative  group overflow-hidden h-full w-full">
+              <Image
+                src="/images/amie.png"
+                alt="Amie-landing"
+                fill
+                className="w-full h-full object-cover  rounded-lg  "
+              />
+            </div>
+          </div>
+          <Link
+            href="https://amie-note.vercel.app/"
+            target="_next-page"
+            className="px-2.5 py-1.5  flex flex-col gap-1 dark:group-hover:bg-neutral-900/90  group-hover:bg-neutral-200/90 duration-900  ease-in-out transition-all"
+          >
+            <span className="text-[10px] font-mono font-medium text-neutral-400 dark:text-neutral-500 uppercase tracking-widest">
+              Build
+            </span>
+            <h1 className="text-lg font-bold font-sans dark:text-neutral-300/90 text-neutral-800/90">
+              Amie Note
+            </h1>
+            <p className="text-xs font-sans text-neutral-500 dark:text-neutral-400 leading-relaxed">
+              Anime Landing Manage your meetings with your AI personal assistant - designed with a
+              clean aesthetic
+            </p>
+            <div className="px-1  py-1 flex gap-1.5 flex-wrap">
+              {['Next.js', 'Motion', 'Shadcn', 'Tailwindcss'].map((t) => (
+                <span
+                  key={t}
+                  className="text-[10px] px-1.5 py-0.5 rounded-md font-mono bg-neutral-100 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-400"
+                >
+                  {t}
+                </span>
+              ))}
+            </div>
+          </Link>
+        </div>
+        {/*Second one  */}
         <div className="flex w-full group overflow-hidden flex-col  duration-300 ease-in transition-all dark:bg-black/80 dark:border-neutral-800 bg-white/80 border border-dashed border-neutral-300 ">
           <div className="w-full h-44  group border-dashed px-2 py-2  border-b flex flex-col gap-1 p-2">
             <div className=" relative  group overflow-hidden h-full w-full">
@@ -37,18 +76,22 @@ export const ShowCase = () => {
               />
             </div>
           </div>
-          <div className="px-2.5 py-1.5  flex flex-col gap-1 dark:group-hover:bg-neutral-900/90  group-hover:bg-neutral-200/90 duration-900  ease-in-out transition-all">
+          <Link
+            href="https://quiet-craft.uzwal.dev/"
+            target="_next-page"
+            className="px-2.5 py-1.5  flex flex-col gap-1 dark:group-hover:bg-neutral-900/90  group-hover:bg-neutral-200/90 duration-900  ease-in-out transition-all"
+          >
             <span className="text-[10px] font-mono font-medium text-neutral-400 dark:text-neutral-500 uppercase tracking-widest">
-              Coming Soon
+              Build
             </span>
             <h1 className="text-lg font-bold font-sans dark:text-neutral-300/90 text-neutral-800/90">
               Quiet Craft
             </h1>
-            <p className="text-xs font-sans font-medium dark:text-neutral-400 text-neutral-600 leading-relaxed">
+            <p className="text-xs font-sans text-neutral-500 dark:text-neutral-400 leading-relaxed">
               A personal collection of UI experiments.Built with Next.js, Framer Motion & Tailwind.
             </p>
-            <div className="px-2  py-1 flex gap-1.5 flex-wrap">
-              {['Next.js', 'Motion', 'Shadcn'].map((t) => (
+            <div className="px-1  py-1 flex gap-1.5 flex-wrap">
+              {['Next.js', 'Motion', 'Shadcn', 'Tailwindcss'].map((t) => (
                 <span
                   key={t}
                   className="text-[10px] px-1.5 py-0.5 rounded-md font-mono bg-neutral-100 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-400"
@@ -57,9 +100,9 @@ export const ShowCase = () => {
                 </span>
               ))}
             </div>
-          </div>
+          </Link>
         </div>
-        {/*Second one  */}
+        {/*Third one  */}
         <div className="flex w-full group overflow-hidden flex-col  duration-300 ease-in transition-all dark:bg-black/80 dark:border-neutral-800 bg-white/80 border border-dashed border-neutral-300 ">
           <div className="w-full h-44  group border-dashed px-2 py-2  border-b flex flex-col gap-1 p-2">
             <div className="flex items-center justify-between">
@@ -115,10 +158,11 @@ export const ShowCase = () => {
               Healvora
             </h1>
             <p className="text-xs font-sans text-neutral-500 dark:text-neutral-400 leading-relaxed">
-              Hospital management system with doctor listings and appointment booking.
+              Hospital management system landing page with clean aesthetic UI plus animations
+              intreaction
             </p>
-            <div className="px-2  py-1 flex gap-1.5 flex-wrap">
-              {['Next.js', 'Motion', 'Shadcn'].map((t) => (
+            <div className="px-1  py-1 flex gap-1.5 flex-wrap">
+              {['Next.js', 'Motion', 'Shadcn', 'Tailwindcss'].map((t) => (
                 <span
                   key={t}
                   className="text-[10px] px-1.5 py-0.5 rounded-md font-mono bg-neutral-100 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-400"
@@ -129,7 +173,7 @@ export const ShowCase = () => {
             </div>
           </div>
         </div>
-        {/*Third one  */}
+        {/*Furtrh one  */}
         <div className="flex w-full group overflow-hidden flex-col  duration-300 ease-in transition-all dark:bg-black/80 dark:border-neutral-800 bg-white/80 border border-dashed border-neutral-300 ">
           <div className="w-full h-44 bg-neutral-50 dark:bg-neutral-950 border-b border-dashed border-neutral-300 dark:border-neutral-800 flex items-center justify-center">
             <div className="flex flex-col items-center gap-2.5 border border-neutral-200 dark:border-neutral-800 rounded-xl p-4 bg-white dark:bg-neutral-900 mx-4 w-full">
@@ -166,8 +210,8 @@ export const ShowCase = () => {
             <p className="text-xs font-sans text-neutral-500 dark:text-neutral-400 leading-relaxed">
               Animated card for real-time voice interactions with waveform state transitions.
             </p>
-            <div className="px-2  py-1 flex gap-1.5 flex-wrap">
-              {['Next.js', 'Motion', 'Shadcn'].map((t) => (
+            <div className="px-1  py-1 flex gap-1.5 flex-wrap">
+              {['Next.js', 'Motion', 'Shadcn', 'Tailwindcss'].map((t) => (
                 <span
                   key={t}
                   className="text-[10px] px-1.5 py-0.5 rounded-md font-mono bg-neutral-100 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-400"
