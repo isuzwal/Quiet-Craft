@@ -52,7 +52,7 @@ export const SiteFooter = () => {
               Live Preview
             </span>
             <div className=" mt-2 flex flex-col gap-2">
-              {DocsLink.map((link) => (
+              {LiveLinks.map((link) => (
                 <Link
                   key={link.name}
                   href={link.link}
