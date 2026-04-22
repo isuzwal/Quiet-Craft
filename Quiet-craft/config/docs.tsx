@@ -31,8 +31,12 @@ export const DocsLink: LinksProps[] = [
 
 export const LiveLinks: LinksProps[] = [
   {
-    name: 'Amie Note',
+    name: 'Amie Note Landing page',
     link: 'https://amie-note.vercel.app/',
+  },
+  {
+    name: 'Enops Landing page',
+    link: 'https://enops.vercel.app/',
   },
 ];
 
