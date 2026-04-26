@@ -73,7 +73,7 @@ export const SiteFooter = () => {
                   <Link
                     key={link.name}
                     href={link.link}
-                    className="text-xs font-medium font-sans flex items-center gap-1.5 dark:text-neutral-400 dark:hover:text-neutral-300 text-neutral-600 hover:text-neutral-800 duration-300 ease-in-out transition-all"
+                    className="text-xs font-medium  font-sans flex items-center gap-1.5 fill-neutral-700 text-neutral-600 hover:text-neutral-800 dark:text-neutral-400 dark:hover:text-neutral-300 hover:fill-neutral-950 duration-300 ease-in-out transition-all"
                   >
                     <span className="">{link.icon}</span>
                     {link.name}

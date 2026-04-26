@@ -27,6 +27,10 @@ export const DocsLink: LinksProps[] = [
     name: 'Feature Card',
     link: '/docs/feature-card',
   },
+  {
+    name: 'Post Card',
+    link: '/docs/post-card',
+  },
 ];
 
 export const LiveLinks: LinksProps[] = [
@@ -44,15 +48,15 @@ export const SocialLinks: SocialMedia[] = [
   {
     name: 'Twitter',
     link: 'https://x.com/isuzwal',
-    icon: <Twitter className="size-4" />,
+    icon: <Twitter className="size-4 " />,
   },
   {
-    icon: <Github className="size-4" />,
+    icon: <Github className="size-4 " />,
     name: 'Github',
     link: 'https://github.com/isuzwal',
   },
   {
-    icon: <Linkedin className="size-4" />,
+    icon: <Linkedin className="size-4 " />,
     name: 'LinkedIn',
     link: 'https://www.linkedin.com/in/isuzwal-9719ba289/',
   },
