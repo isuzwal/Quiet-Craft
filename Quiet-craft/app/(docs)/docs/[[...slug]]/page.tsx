@@ -16,7 +16,11 @@ import { SocialMedia } from '@/components/ui/social-media';
 import { TextAnimation } from '@/components/ui/animation-seq';
 import { FeaturesCard } from '@/components/ui/features-card';
 import { PostCard } from '@/components/ui/post-card';
-
+import { AimeLandingPage } from '@/components/ui/showcase-web';
+import { EnopsLandingPage } from '@/components/ui/showcase-web';
+import Link from 'next/link';
+import { ArrowRight } from 'lucide-react';
+// import Link from 'next/link';
 // Statics page
 export async function generateStaticParams() {
   const contentDir = path.join(process.cwd(), '/content/docs');
@@ -124,6 +128,18 @@ export default async function Page({ params }: { params: Promise<{ slug?: string
                     ))}
                   </div>
                 )}
+                {frontmatter.liveurl && (
+                  <Link
+                    href={frontmatter.liveurl}
+                    target="_blank"
+                    className="flex items-center  group justify-center gap-1 px-2 py-1.5 rounded-md text-[10px] font-sans font-medium
+            dark:bg-neutral-900 border dark:border-neutral-800/70 border-slate-200
+             dark:text-neutral-300 text-neutral-600 hover:bg-slate-100 dark:hover:bg-neutral-800 transition-all"
+                  >
+                    Live Preview{' '}
+                    <ArrowRight className="size-3.5 group-hover:translate-x-0.5 duration-300 ease-in-out" />
+                  </Link>
+                )}
               </div>
             </div>
           </div>
@@ -214,6 +230,8 @@ export default async function Page({ params }: { params: Promise<{ slug?: string
               TextAnimation,
               FeaturesCard,
               PostCard,
+              AimeLandingPage,
+              EnopsLandingPage,
             }}
           />
         </div>

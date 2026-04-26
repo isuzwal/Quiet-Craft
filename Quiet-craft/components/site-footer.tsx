@@ -1,4 +1,4 @@
-import { DocsLink, LiveLinks, SocialLinks } from '@/config/docs';
+import { DocsLink, Showcase, SocialLinks } from '@/config/docs';
 import Image from 'next/image';
 import Link from 'next/link';
 
@@ -33,7 +33,7 @@ export const SiteFooter = () => {
           </div>
           <div className=" ">
             <span className="text-base font-semibold font-sans dark:text-neutral-300 text-neutral-800">
-              Designs
+              Designs Components
             </span>
             <div className=" mt-2 flex flex-col gap-2">
               {DocsLink.map((link) => (
@@ -49,10 +49,10 @@ export const SiteFooter = () => {
           </div>
           <div className=" ">
             <span className="text-base font-semibold font-sans dark:text-neutral-300 text-neutral-800">
-              Live Preview
+              Showcase
             </span>
             <div className=" mt-2 flex flex-col gap-2">
-              {LiveLinks.map((link) => (
+              {Showcase.map((link) => (
                 <Link
                   key={link.name}
                   href={link.link}
