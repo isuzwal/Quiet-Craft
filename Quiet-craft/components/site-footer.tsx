@@ -22,12 +22,18 @@ export const SiteFooter = () => {
               </div>
               <span>Quite Craft</span>
             </Link>
-            <div className="mt-1">
+            <div className="mt-1 flex-col flex gap-2">
               <Link
                 href="/docs"
                 className="text-xs mt-1  px-0.5 font-medium font-sans dark:text-neutral-400 dark:hover:text-neutral-300 text-neutral-600 hover:text-neutral-800 duration-300 ease-in-out transition-all"
               >
                 Introduction
+              </Link>
+              <Link
+                href="/playground"
+                className="text-xs mt-1  px-0.5 font-medium font-sans dark:text-neutral-400 dark:hover:text-neutral-300 text-neutral-600 hover:text-neutral-800 duration-300 ease-in-out transition-all"
+              >
+                Playground
               </Link>
             </div>
           </div>
