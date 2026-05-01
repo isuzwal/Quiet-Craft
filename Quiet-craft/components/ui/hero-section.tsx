@@ -41,11 +41,11 @@ export const HeroSection = () => {
   const SecondHeading = ` Our team is here to build digital stragies that drive real results.`;
   return (
     <div className="w-full bg-background">
-      <div className="w-full max-w-5xl  min-h-screen  mx-auto sm:py-2 ">
+      <div className="w-full max-w-5xl  min-h-screen  mx-auto  ">
         <nav
-          className={`flex items-center   relative  justify-between px-3 rounded-md  py-1.5  ${scrolled ? '  dark:bg-neutral-900 bg-neutral-100  border-[1.5px]  dark:border-neutral-950  border-zinc-100  ' : null}   z-10`}
+          className={`flex items-center  max-w-5xl w-full fixed    mx-auto  justify-between   py-1.5  ${scrolled ? '  dark:bg-neutral-950 bg-neutral-50  dark:border-neutral-950  border-zinc-100  ' : null}   z-20`}
         >
-          <Link href={'/'} className="flex gap-1.5 items-center">
+          <Link href={'/'} className="flex gap-1.5 items-center px-2">
             <div className="  flex justify-center rounded-md items-center w-5 h-5 rotate-45 border-[1.5px] dark:border-neutral-100 border-black">
               <div className=" w-2 h-2 rounded-full dark:bg-white bg-black" />
             </div>
@@ -53,12 +53,12 @@ export const HeroSection = () => {
           </Link>
           <button
             onClick={() => IsOpened((prev) => !prev)}
-            className=" sm:hidden cursor-pointer block"
+            className=" sm:hidden cursor-pointer block px-1.5"
           >
             {open ? <X className="size-4" /> : <Menu className="size-4" />}
           </button>
           {open && (
-            <div className="  absolute     top-7 py-2 w-full left-0  sm:hidden flex flex-col z-20 items-start gap-4 justify-center">
+            <div className="  absolute  dark:bg-neutral-950 bg-neutral-50   top-7.5 py-2 w-full left-0  sm:hidden flex flex-col z-20 items-start gap-4 justify-center">
               <button className="text-xs font-sans  text-neutral-950 dark:text-neutral-100  dark:hover:text-neutral-500 hover:text-neutral-800 duration-300  ease-in-out transition-all cursor-pointer   font-medium px-5 py-1 rounded-lg ">
                 Home
               </button>
@@ -70,7 +70,7 @@ export const HeroSection = () => {
               </button>
             </div>
           )}
-          <div className=" hidden sm:flex items-center gap-4 justify-center">
+          <div className=" hidden sm:flex items-center justify-between gap-2 px-2">
             <button className="text-xs font-sans  text-neutral-950 dark:text-neutral-100 hover:text-neutral-300 duration-300  ease-in-out transition-all cursor-pointer   font-medium px-5 py-1 rounded-lg ">
               Home
             </button>
@@ -82,7 +82,7 @@ export const HeroSection = () => {
             </button>
           </div>
         </nav>
-        <section className=" px-1 w-full   relative py-34   flex  items-center ">
+        <section className=" px-1 w-full   relative py-28 sm:py-34   flex  items-center ">
           <div className=" max-w-2xl w-full flex flex-col    justify-start py-4">
             <motion.h1
               initial={{
@@ -148,7 +148,7 @@ export const HeroSection = () => {
                 </motion.p>
               ))}
             </div>
-            <div className="py-4  flex flex-col  sm:flex-row gap-4 sm:gap-2  items-center  ">
+            <div className="py-4  flex  gap-1.5   items-center  ">
               {showActions && (
                 <>
                   <motion.button
@@ -180,7 +180,7 @@ export const HeroSection = () => {
                         : { opacity: 0, y: 12, filter: 'blur(8px)' }
                     }
                     transition={{ duration: 0.5, delay: 0.12, ease: 'easeOut' }}
-                    className="flex justify-center sm:justify-between items-center gap-0.5 max-w-[16rem] w-full"
+                    className="flex justify-center   sm:justify-between items-center gap-0.5  w-fit "
                   >
                     <div className="relative flex w-20 items-center">
                       <div className="absolute z-30 left-0 w-7 h-7 overflow-hidden flex justify-center items-center rounded-full">
