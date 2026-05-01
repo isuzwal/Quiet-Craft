@@ -7,16 +7,15 @@ export const TextAnimation = () => {
   const text = `Hi, I'm uzwal. I enjoy building things on the web.`;
 
   useEffect(() => {
+    const animationtext = async () => {
+      await animate(
+        'span',
+        { opacity: 1, filter: 'blur(0px)', y: 0 },
+        { duration: 1, ease: 'easeInOut', delay: stagger(0.092) }
+      );
+    };
     animationtext();
-  }, []);
-
-  const animationtext = () => {
-    animate(
-      'span',
-      { opacity: 1, filter: 'blur(0px)', y: 0 },
-      { duration: 1, ease: 'easeInOut', delay: stagger(0.092) }
-    );
-  };
+  }, [animate]);
 
   return (
     <div
