@@ -60,25 +60,31 @@ export const HeroSection = () => {
           {open && (
             <div className="  absolute  dark:bg-neutral-950 bg-neutral-50   top-7.5 py-2 w-full left-0  sm:hidden flex flex-col z-20 items-start gap-4 justify-center">
               <button className="text-xs font-sans  text-neutral-950 dark:text-neutral-100  dark:hover:text-neutral-500 hover:text-neutral-800 duration-300  ease-in-out transition-all cursor-pointer   font-medium px-5 py-1 rounded-lg ">
-                Home
+                SERVICES
               </button>
               <button className="text-xs font-sans  text-neutral-950 dark:text-neutral-100  dark:hover:text-neutral-500 hover:text-neutral-800 duration-300  ease-in-out transition-all cursor-pointer   font-medium px-5 py-1 rounded-lg ">
-                About
+                PHILOSPHY
               </button>
               <button className="text-xs font-sans  text-neutral-950 dark:text-neutral-100  dark:hover:text-neutral-500 hover:text-neutral-800 duration-300  ease-in-out transition-all cursor-pointer   font-medium px-5 py-1 rounded-lg ">
-                Serives
+                WORK
+              </button>
+              <button className="text-xs font-sans  text-neutral-950 dark:text-neutral-100  dark:hover:text-neutral-500 hover:text-neutral-800 duration-300  ease-in-out transition-all cursor-pointer   font-medium px-5 py-1 rounded-lg ">
+                PROCESS
               </button>
             </div>
           )}
           <div className=" hidden sm:flex items-center justify-between gap-2 px-2">
-            <button className="text-xs font-sans  text-neutral-950 dark:text-neutral-100 hover:text-neutral-300 duration-300  ease-in-out transition-all cursor-pointer   font-medium px-5 py-1 rounded-lg ">
-              Home
+            <button className="text-xs font-sans  text-neutral-950 dark:text-neutral-100  dark:hover:text-neutral-500 hover:text-neutral-800 duration-300  ease-in-out transition-all cursor-pointer   font-medium px-5 py-1 rounded-lg ">
+              SERVICES
             </button>
-            <button className="text-xs font-sans  text-neutral-950 dark:text-neutral-100 hover:text-neutral-300 duration-300  ease-in-out transition-all cursor-pointer   font-medium px-5 py-1 rounded-lg ">
-              About
+            <button className="text-xs font-sans  text-neutral-950 dark:text-neutral-100  dark:hover:text-neutral-500 hover:text-neutral-800 duration-300  ease-in-out transition-all cursor-pointer   font-medium px-5 py-1 rounded-lg ">
+              PHILOSPHY
             </button>
-            <button className="text-xs font-sans  text-neutral-950 dark:text-neutral-100  hover:text-neutral-300 duration-300  ease-in-out transition-all cursor-pointer   font-medium px-5 py-1 rounded-lg ">
-              Serives
+            <button className="text-xs font-sans  text-neutral-950 dark:text-neutral-100  dark:hover:text-neutral-500 hover:text-neutral-800 duration-300  ease-in-out transition-all cursor-pointer   font-medium px-5 py-1 rounded-lg ">
+              WORK
+            </button>
+            <button className="text-xs font-sans  text-neutral-950 dark:text-neutral-100  dark:hover:text-neutral-500 hover:text-neutral-800 duration-300  ease-in-out transition-all cursor-pointer   font-medium px-5 py-1 rounded-lg ">
+              PROCESS
             </button>
           </div>
         </nav>
