@@ -31,6 +31,10 @@ export const DocsLink: LinksProps[] = [
     name: 'Post Card',
     link: '/docs/post-card',
   },
+  {
+    name: 'Chat Box',
+    link: '/docs/chat-box',
+  },
 ];
 
 export const Showcase: LinksProps[] = [
