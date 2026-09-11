@@ -4,36 +4,40 @@ import { SiPeerlist } from 'react-icons/si';
 
 export const DocsLink: LinksProps[] = [
   {
-    name: 'Hover card',
-    link: '/docs/hover-card',
-  },
-  {
     name: 'Buttons',
     link: '/docs/buttons',
+  },
+  {
+    name: 'Chat Box',
+    link: '/docs/chat-box',
   },
   {
     name: 'Voice Card',
     link: '/docs/voice-card',
   },
   {
+    name: 'Feature Card',
+    link: '/docs/feature-card',
+  },
+  {
     name: 'Fade Reval',
     link: '/docs/fade-reval',
   },
   {
-    name: 'Text Reval',
-    link: '/docs/text-reval',
-  },
-  {
-    name: 'Feature Card',
-    link: '/docs/feature-card',
+    name: 'Hover card',
+    link: '/docs/hover-card',
   },
   {
     name: 'Post Card',
     link: '/docs/post-card',
   },
   {
-    name: 'Chat Box',
-    link: '/docs/chat-box',
+    name: 'Product Card',
+    link: '/docs/product-card',
+  },
+  {
+    name: 'Text Reval',
+    link: '/docs/text-reval',
   },
 ];
 

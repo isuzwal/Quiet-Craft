@@ -16,6 +16,7 @@ import { SocialMedia } from '@/components/ui/social-media';
 import { TextAnimation } from '@/components/ui/animation-seq';
 import { FeaturesCard } from '@/components/ui/features-card';
 import { PostCard } from '@/components/ui/post-card';
+import { ProductCards } from '@/components/ui/product-card';
 import { ChatBox } from '@/components/ui/ai-model-chat-box';
 import { AimeLandingPage } from '@/components/ui/showcase-web';
 import { EnopsLandingPage } from '@/components/ui/showcase-web';
@@ -234,6 +235,7 @@ export default async function Page({ params }: { params: Promise<{ slug?: string
               AimeLandingPage,
               EnopsLandingPage,
               ChatBox,
+              ProductCards,
             }}
           />
         </div>

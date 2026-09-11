@@ -10,6 +10,10 @@ pageExtensions: ['js', 'jsx', 'ts', 'tsx', 'md', 'mdx'],
       protocol: "https",
       hostname: "i.pinimg.com",
     },
+    {
+      protocol:"https",
+      hostname:"picsum.photos"
+    }
   ],
 }
 
