@@ -39,7 +39,11 @@ export const DocsLink: LinksProps[] = [
     name: 'Text Reval',
     link: '/docs/text-reval',
   },
-];
+  {
+    name: 'Animated Search Input',
+    link: '/docs/search-input-box',
+  },
+].sort((a, b) => a.name.localeCompare(b.name));
 
 export const Showcase: LinksProps[] = [
   {

@@ -20,6 +20,7 @@ import { ProductCards } from '@/components/ui/product-card';
 import { ChatBox } from '@/components/ui/ai-model-chat-box';
 import { AimeLandingPage } from '@/components/ui/showcase-web';
 import { EnopsLandingPage } from '@/components/ui/showcase-web';
+import { SearchInputBox } from '@/components/ui/search-input-box';
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 // import Link from 'next/link';
@@ -236,6 +237,7 @@ export default async function Page({ params }: { params: Promise<{ slug?: string
               EnopsLandingPage,
               ChatBox,
               ProductCards,
+              SearchInputBox,
             }}
           />
         </div>

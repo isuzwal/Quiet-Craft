@@ -6,7 +6,7 @@ export const SiteFooter = () => {
   return (
     <div className=" max-w-6xl mx-auto   flex mt-6  px-2  w-full ">
       <div className="py-6 w-full flex justify-center items-center">
-        <div className=" w-full  grid  gap-4 grid-cols-2 sm:grid-cols-3 lg:grid-cols-4">
+        <div className=" w-full  grid  gap-4 grid-cols-2  lg:grid-cols-4">
           <div className="">
             <Link
               href="/"
@@ -34,6 +34,12 @@ export const SiteFooter = () => {
                 className="text-xs mt-1  px-0.5 font-medium font-sans dark:text-neutral-400 dark:hover:text-neutral-300 text-neutral-600 hover:text-neutral-800 duration-300 ease-in-out transition-all"
               >
                 Playground
+              </Link>
+              <Link
+                href="https://uzwal.dev/"
+                className="text-xs mt-1  px-0.5 font-medium font-sans dark:text-neutral-400 dark:hover:text-neutral-300 text-neutral-600 hover:text-neutral-800 duration-300 ease-in-out transition-all"
+              >
+                Behind the Craft
               </Link>
             </div>
           </div>
@@ -71,7 +77,7 @@ export const SiteFooter = () => {
           </div>
           <div className=" ">
             <span className="text-base font-semibold font-sans dark:text-neutral-300 text-neutral-800">
-              Contact
+              Contact Us
             </span>
             <div className=" mt-1.5 flex flex-col gap-2">
               <div className=" flex flex-col gap-2">
